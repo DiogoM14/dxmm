@@ -1,12 +1,12 @@
 ---
 title: Que problema é que o Bitcoin resolve na minha vida?
 date: 2026-12-04
-tags: []
+tags: [bitcoin, economics]
 ---
 
 **Nota:** Percebo pouco de Bitcoin. Neste artigo, tento explicar por que razão o ativo não me atrai e por que considero que dedicar mais tempo a estudá-lo seria, **para mim**, uma perda de tempo.
 
-## Índice
+## **Índice**
 
 1. [Bitcoin: que problema estamos a tentar resolver?](#que-problema-estamos-a-tentar-resolver)
 2. [Tempo, trabalho, valor e energia](#tempo-trabalho-valor-e-energia)
@@ -22,7 +22,7 @@ tags: []
 12. [O dólar e o Bitcoin podem coexistir?](#coexistencia-com-o-dolar)
 13. [No fim de contas, preciso de Bitcoin?](#preciso-de-bitcoin)
 
-<h2 id="que-problema-estamos-a-tentar-resolver">Bitcoin: que problema estamos a tentar resolver?</h2>
+<h2 id="que-problema-estamos-a-tentar-resolver"><strong>Bitcoin: que problema estamos a tentar resolver?</strong></h2>
 
 Antes de discutir se Bitcoin é um bom investimento ou uma alternativa ao dólar, quero perceber para que serve. Uma tecnologia pode ser extraordinária e, mesmo assim, não ser necessária para todos. Pensa num carro. Para quem vive numa aldeia com poucos transportes, pode ser a única forma prática de ir trabalhar. Para quem tem metro perto de casa e do trabalho, comprar um carro só para fazer o mesmo percurso pode não compensar. Para avaliar o Bitcoin, preciso de compreender primeiro o dinheiro, depois os problemas que o sistema atual apresenta e, finalmente, perceber se o Bitcoin os resolve melhor.
 

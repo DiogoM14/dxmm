@@ -1,7 +1,7 @@
 ---
 title: From Local Networks to the Internet
 date: 2026-11-07
-tags: []
+tags: [networking, internet]
 ---
 
 Networking is one of those subjects where it is relatively easy to use a technology without understanding how it actually works.

@@ -1,7 +1,7 @@
 ---
 title: The purpose of this blog
 date: 2026-09-01
-tags: []
+tags: [writing]
 ---
 
 This whole blog is solely for me. I'm writing for myself, I don't want to write perfectly, I don't intend to be scientific about what I will say. If someone that's not me is reading this, keep in mind this was not written for you, even though you can see something interesting, that's purely a personal note.

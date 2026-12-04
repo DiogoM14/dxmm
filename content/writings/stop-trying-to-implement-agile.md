@@ -1,7 +1,7 @@
 ---
 title: Stop Trying to Implement Agile
 date: 2026-11-25
-tags: []
+tags: [agile, software-development]
 ---
 
 “You are an honest man.” What does that mean?
