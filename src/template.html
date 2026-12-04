@@ -119,7 +119,30 @@ li { margin: .2rem 0; }
 .filter a { padding: .15rem 0; }
 article .tags { margin: -2rem 0 2.5rem; }
 .empty { color: var(--muted); }
-@media (max-width: 40rem) { .home { min-height: calc(100svh - 11rem); } .list li { flex-wrap: wrap; row-gap: .1rem; } .list .tags { margin-left: 7rem; width: 100%; } }
+@media (max-width: 40rem) {
+  header .inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding-top: 2rem;
+    gap: 0 .75rem;
+  }
+  .brand { display: contents; }
+  .brand a { font-size: 1.4rem; }
+  .brand span { grid-column: 1 / -1; grid-row: 2; font-size: .9rem; }
+  header nav { grid-column: 2; grid-row: 1; gap: .75rem; font-size: .95rem; }
+  main { margin-top: 2rem; }
+  .home { min-height: calc(100svh - 11rem); }
+  .filter:empty, .list .tags:empty { display: none; }
+  .list li { display: grid; gap: .15rem; margin: 0 0 1rem; }
+  .list li > a { line-height: 1.4; text-wrap: balance; }
+  .list .tags { margin-left: 0; }
+}
+@media (max-width: 23.5rem) {
+  header .inner, header.scrolled .inner, .wrap { padding-inline: 1.25rem; }
+  header .inner { column-gap: .5rem; }
+  .brand a { font-size: 1.2rem; }
+  header nav { gap: .5rem; font-size: .85rem; }
+}
 article p { margin: 0 0 1.2rem; }
 article h2 { font-style: normal; color: var(--fg); font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
 article [id] { scroll-margin-top: calc(var(--header-height, 9.5rem) + 1rem); }
